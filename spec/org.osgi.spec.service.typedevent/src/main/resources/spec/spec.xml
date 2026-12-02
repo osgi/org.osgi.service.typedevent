@@ -1438,7 +1438,7 @@ public class ExampleUnhandledConsumer implements UnhandledEventHandler {
       GET]</code> so that they may retrieve the Typed Event Bus and use it. In
       addition, event sources require <code>TopicPermission[ &lt;topic&gt;,
       PUBLISH]</code> for each topic they want to send events to. This
-      includes any default topic names that are used when publishing</para>
+      includes any default topic names that are used when publishing events.</para>
 
       <para>Bundles that need to monitor events flowing through the bus must
       be granted permission to get the <code>TypedEventMonitor</code> service,
